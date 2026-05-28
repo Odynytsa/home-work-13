@@ -1,0 +1,33 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.square {
+  fill: red;
+  stroke: green;
+  stroke-width: 5;
+
+  animation: color-change 2s infinite alternate;
+}
+
+@keyframes color-change {
+  0% {
+    fill: red;
+    stroke: green;
+  }
+
+  50% {
+    fill: blue;
+    stroke: yellow;
+  }
+
+  100% {
+    fill: purple;
+    stroke: black;
+  }
+}
